@@ -247,7 +247,7 @@ const styles = (colors: ReturnType<typeof useColors>) =>
     backBtnAlt: { backgroundColor: colors.secondary, paddingHorizontal: 20, paddingVertical: 10, borderRadius: 10 },
     backBtnAltText: { fontSize: 14, color: colors.foreground, fontFamily: "Inter_500Medium" },
     topNav: { flexDirection: "row", justifyContent: "space-between", paddingHorizontal: 16, paddingBottom: 10, position: "absolute", top: 0, left: 0, right: 0, zIndex: 10 },
-    navBtn: { backgroundColor: "rgba(255,255,255,0.9)", borderRadius: 20, width: 40, height: 40, alignItems: "center", justifyContent: "center", shadowColor: "#000", shadowOpacity: 0.1, shadowRadius: 4, elevation: 2 },
+    navBtn: { backgroundColor: "rgba(255,255,255,0.9)", borderRadius: 20, width: 40, height: 40, alignItems: "center", justifyContent: "center", borderWidth: 1, borderColor: "rgba(0,0,0,0.08)" },
     imageContainer: { height: 280, backgroundColor: colors.muted, position: "relative" },
     imagePlaceholder: { flex: 1, alignItems: "center", justifyContent: "center" },
     trendBadge: { position: "absolute", bottom: 12, left: 12, backgroundColor: colors.gold, paddingHorizontal: 10, paddingVertical: 4, borderRadius: 6 },

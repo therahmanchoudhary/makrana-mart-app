@@ -207,7 +207,7 @@ const styles = (colors: ReturnType<typeof useColors>) =>
     planText: { fontSize: 11, color: "#fff", fontFamily: "Inter_600SemiBold" },
     fastBadge: { flexDirection: "row", alignItems: "center", gap: 4, backgroundColor: colors.gold + "22", paddingHorizontal: 10, paddingVertical: 4, borderRadius: 6 },
     fastText: { fontSize: 11, color: colors.gold, fontFamily: "Inter_600SemiBold" },
-    statsRow: { flexDirection: "row", backgroundColor: colors.card, marginHorizontal: 16, marginTop: -16, borderRadius: 14, padding: 16, justifyContent: "space-around", borderWidth: 1, borderColor: colors.border, elevation: 3, shadowColor: "#000", shadowOpacity: 0.08, shadowRadius: 8 },
+    statsRow: { flexDirection: "row", backgroundColor: colors.card, marginHorizontal: 16, marginTop: -16, borderRadius: 14, padding: 16, justifyContent: "space-around", borderWidth: 1, borderColor: colors.border },
     statItem: { alignItems: "center", gap: 3 },
     statValue: { fontSize: 18, fontFamily: "Inter_700Bold", color: colors.navy },
     statLabel: { fontSize: 11, color: colors.mutedForeground, fontFamily: "Inter_400Regular" },
