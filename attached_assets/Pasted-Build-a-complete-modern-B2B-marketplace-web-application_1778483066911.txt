@@ -1,0 +1,588 @@
+Build a complete modern B2B marketplace web application named “Makrana Mart”.
+
+Makrana Mart is a marble-focused B2B marketplace platform inspired by large B2B platforms, but specialized only for:
+- Makrana Marble
+- Granite
+- Marble Handicrafts
+- Marble Temples
+- Inlay Work
+- Stone Articles
+- Construction Stone Products
+
+The platform should look premium, modern, scalable, mobile-friendly, and production-ready.
+
+==================================================
+TECH STACK
+==================================================
+
+Frontend:
+- React.js
+- Tailwind CSS
+- Framer Motion animations
+- Responsive mobile-first design
+- Modern glassmorphism + clean business UI
+
+Backend:
+- Node.js + Express.js
+OR
+- Spring Boot Java backend (better for scalability)
+
+Database:
+- PostgreSQL or MySQL
+
+Authentication:
+- JWT authentication
+- OTP login support
+- Role-based access system
+
+Storage:
+- Cloudinary or Firebase Storage for image/video uploads
+
+Deployment Ready:
+- Vercel frontend
+- Render/Railway backend
+- Environment variables support
+
+==================================================
+USER ROLES
+==================================================
+
+1. Buyer
+2. Seller/Supplier
+3. Admin
+
+==================================================
+MAIN FEATURES
+==================================================
+
+--------------------------------------------------
+1. SELLER REGISTRATION SYSTEM
+--------------------------------------------------
+
+Create a complete seller onboarding system.
+
+Seller can:
+- Register business
+- Upload company logo
+- Add GST number
+- Add business address
+- Add phone number
+- Add WhatsApp number
+- Add business description
+- Add years of experience
+- Add certifications
+- Upload factory images
+- Upload company videos
+
+Features:
+- OTP verification
+- Email verification
+- GST verification field
+- Verified seller badge
+- Business profile page
+
+==================================================
+2. BUYER REGISTRATION SYSTEM
+==================================================
+
+Buyer can:
+- Create account
+- Login/signup
+- Save favorite products
+- Save favorite suppliers
+- Send inquiries
+- Track inquiries
+- Chat with suppliers
+
+==================================================
+3. PRODUCT LISTING SYSTEM
+==================================================
+
+Seller can add unlimited products.
+
+Each product should contain:
+- Product title
+- SEO-friendly slug URL
+- Product images gallery
+- Video upload
+- Product description
+- Product category
+- Product subcategory
+- Material type
+- Color
+- Dimensions
+- MOQ (minimum order quantity)
+- Price
+- Discount
+- Stock availability
+- Delivery time
+- Location
+- Tags/keywords
+
+Add:
+- Similar product suggestions
+- Related products
+- Trending products section
+
+==================================================
+4. ADVANCED SEARCH SYSTEM
+==================================================
+
+Create a powerful search engine.
+
+Features:
+- Search products
+- Search suppliers
+- Search categories
+- Auto-suggestions
+- Filters
+- Price filter
+- Location filter
+- Category filter
+- Material filter
+- Verified sellers filter
+- Top-rated sellers filter
+
+==================================================
+5. CATEGORY SYSTEM
+==================================================
+
+Create category hierarchy.
+
+Example:
+Construction
+→ Marble
+→ White Marble
+→ Makrana Marble
+
+Main categories:
+- Marble Slabs
+- Granite
+- Marble Temple
+- Marble Fountain
+- Marble Handicraft
+- Stone Jali
+- Inlay Work
+- Flooring Marble
+
+==================================================
+6. BUYER INQUIRY / LEAD SYSTEM
+==================================================
+
+Every product page should contain:
+- Get Best Price button
+- Send Inquiry button
+- WhatsApp button
+- Call Now button
+
+When buyer sends inquiry:
+- Seller receives notification
+- Seller receives lead in dashboard
+- Save inquiry in database
+
+Lead data:
+- Buyer name
+- Phone
+- Requirement
+- Quantity
+- Budget
+- Location
+
+==================================================
+7. LEAD MANAGEMENT CRM
+==================================================
+
+Seller dashboard should contain CRM.
+
+Features:
+- New leads
+- Interested leads
+- Negotiation leads
+- Closed deals
+- Rejected leads
+- Follow-up reminders
+- Notes system
+- Lead assignment
+- Priority marking
+
+==================================================
+8. REAL-TIME CHAT SYSTEM
+==================================================
+
+Create in-app messaging system.
+
+Features:
+- Buyer-seller chat
+- File sharing
+- Image sharing
+- Online/offline status
+- Typing indicator
+- Notification badges
+
+==================================================
+9. WHATSAPP INTEGRATION
+==================================================
+
+Add WhatsApp integration.
+
+Features:
+- Direct WhatsApp chat
+- Inquiry auto-share to WhatsApp
+- Click-to-chat
+- WhatsApp floating button
+
+==================================================
+10. CALL INTEGRATION
+==================================================
+
+Features:
+- Click-to-call
+- Seller phone visibility
+- Call inquiry tracking
+
+==================================================
+11. RATINGS & REVIEWS SYSTEM
+==================================================
+
+Buyers can:
+- Give ratings
+- Write reviews
+- Upload review images
+
+Features:
+- Verified reviews
+- Seller response
+- Average ratings
+- Review sorting
+
+==================================================
+12. PREMIUM MEMBERSHIP SYSTEM
+==================================================
+
+Create paid seller plans.
+
+Plans:
+- Free
+- Silver
+- Gold
+- Platinum
+
+Premium benefits:
+- Higher ranking
+- More visibility
+- Featured badge
+- More inquiries
+- Homepage promotion
+
+==================================================
+13. INTERNAL ADS SYSTEM
+==================================================
+
+Create advertisement system.
+
+Features:
+- Sponsored products
+- Sponsored suppliers
+- Banner ads
+- Homepage ads
+- Top search ranking ads
+
+==================================================
+14. ANALYTICS DASHBOARD
+==================================================
+
+Seller analytics:
+- Profile views
+- Product views
+- Inquiry count
+- Conversion rate
+- Traffic analytics
+- Buyer location analytics
+- Top-performing products
+
+Admin analytics:
+- Total users
+- Revenue
+- Active sellers
+- Inquiry statistics
+
+==================================================
+15. RFQ SYSTEM (REQUEST FOR QUOTATION)
+==================================================
+
+Buyer can post bulk requirements.
+
+Example:
+“Need 500 sq ft Makrana Marble”
+
+Suppliers can:
+- Send quotations
+- Negotiate
+- Chat with buyer
+
+==================================================
+16. BULK MESSAGE SYSTEM
+==================================================
+
+Suppliers can:
+- Send promotional messages
+- Share offers
+- Send bulk announcements
+
+==================================================
+17. ORDER MANAGEMENT SYSTEM
+==================================================
+
+Features:
+- Inquiry → Deal → Order workflow
+- Order tracking
+- Order history
+- Order status updates
+- Invoice generation
+
+==================================================
+18. PAYMENT SYSTEM
+==================================================
+
+Integrate:
+- Razorpay
+- Stripe
+- UPI
+- Net banking
+
+Features:
+- Secure checkout
+- Seller subscription payments
+- Order payments
+
+==================================================
+19. LOGISTICS SYSTEM
+==================================================
+
+Features:
+- Transport details
+- Delivery tracking
+- Shipping estimation
+- Dispatch status
+
+==================================================
+20. MULTI-LANGUAGE SUPPORT
+==================================================
+
+Support:
+- English
+- Hindi
+
+Add language switcher.
+
+==================================================
+21. DIGITAL CATALOG GENERATOR
+==================================================
+
+Seller can:
+- Generate PDF catalog
+- Share brochure
+- Download printable product sheets
+
+==================================================
+22. IMAGE & VIDEO MANAGEMENT
+==================================================
+
+Features:
+- Multiple image upload
+- Drag-drop upload
+- Product videos
+- Factory videos
+- Image compression
+- Gallery preview
+
+==================================================
+23. INVENTORY MANAGEMENT
+==================================================
+
+Seller can:
+- Update stock
+- Mark out of stock
+- Inventory tracking
+
+==================================================
+24. LOCATION-BASED MARKETPLACE
+==================================================
+
+Features:
+- Nearby suppliers
+- City-based suppliers
+- Google Maps integration
+- Location search
+
+==================================================
+25. RESPONSE RATE SYSTEM
+==================================================
+
+Track:
+- Seller response time
+- Inquiry reply speed
+- Call response
+
+Show:
+- “Fast Responder” badge
+
+==================================================
+26. AI RECOMMENDATION SYSTEM
+==================================================
+
+Show:
+- Similar products
+- Related suppliers
+- Trending marble products
+- Recommended categories
+
+==================================================
+27. SEO OPTIMIZATION
+==================================================
+
+Features:
+- SEO-friendly URLs
+- Meta tags
+- Sitemap
+- Fast loading
+- Server-side optimization
+- Product indexing
+
+==================================================
+28. NOTIFICATION SYSTEM
+==================================================
+
+Notifications:
+- Inquiry alerts
+- Order updates
+- Chat messages
+- Payment alerts
+
+Support:
+- Push notifications
+- Email notifications
+- SMS notifications
+
+==================================================
+29. TRUST & VERIFICATION SYSTEM
+==================================================
+
+Verification:
+- GST verification
+- Phone verification
+- Email verification
+- Business verification
+
+Show:
+- Verified badges
+- Trust score
+
+==================================================
+30. COMPLETE ADMIN PANEL
+==================================================
+
+Create powerful admin dashboard.
+
+Admin features:
+- Manage users
+- Manage sellers
+- Manage buyers
+- Manage products
+- Approve listings
+- Manage ads
+- Manage subscriptions
+- View analytics
+- Fraud detection
+- Ban users
+- Manage categories
+- Manage payments
+- Manage inquiries
+- Manage reviews
+
+==================================================
+UI/UX REQUIREMENTS
+==================================================
+
+Design should be:
+- Premium
+- Fast
+- Modern
+- Mobile responsive
+- Business-focused
+- Smooth animations
+- Clean dashboard layouts
+
+Pages required:
+- Home page
+- Product listing page
+- Product details page
+- Supplier profile page
+- Buyer dashboard
+- Seller dashboard
+- Admin dashboard
+- Login/signup page
+- RFQ page
+- Chat page
+- Membership plans page
+- Contact page
+
+==================================================
+HOME PAGE SECTIONS
+==================================================
+
+Include:
+- Hero section
+- Search bar
+- Top categories
+- Featured suppliers
+- Trending products
+- Premium sellers
+- Customer testimonials
+- Statistics section
+- Call-to-action banners
+
+==================================================
+SECURITY
+==================================================
+
+Implement:
+- JWT auth
+- Password hashing
+- API validation
+- Rate limiting
+- Secure uploads
+- SQL injection protection
+- XSS protection
+
+==================================================
+EXTRA REQUIREMENTS
+==================================================
+
+- Fully responsive design
+- Clean reusable code
+- Proper folder structure
+- API architecture
+- Database schema
+- Modular components
+- Scalable backend
+- Production-ready code
+- Comments in important code sections
+
+==================================================
+FINAL GOAL
+==================================================
+
+Makrana Mart should feel like a real modern marble B2B marketplace startup focused only on marble and stone industry businesses.
+
+The application should look professional enough to attract:
+- Marble manufacturers
+- Marble wholesalers
+- Temple makers
+- Granite traders
+- Builders
+- Interior designers
+- Architects
+- Construction companies
+
+Generate complete frontend + backend + database schema + API routes + dashboard system + authentication + responsive UI.

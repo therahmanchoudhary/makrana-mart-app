@@ -1,0 +1,32 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "l_q3868bowi6Bzl7zjJZ6"
+uri = "file://artifacts/mobile/assets/images/icon.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "U_RtQQ_bKDiJIGHiotEBH"
+uri = "file://artifacts/mobile/assets/images/hero_marble.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "aygh0gOMqwom6ZhFrMx7y"
+uri = "file://artifacts/mobile/assets/images/marble_temple.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "z5dK1V3GG-DKO6DcbNeXL"
+uri = "file://artifacts/mobile/assets/images/granite_slab.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "VIqKrCsmbdVHA3_W3g9Gl"
+uri = "file://artifacts/mobile/assets/images/inlay_work.png"
+type = "image"
+title = "generated_image"
